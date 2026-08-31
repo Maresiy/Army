@@ -1,0 +1,10 @@
+[project]
+name = "tg-heart-bot"
+version = "1.0.0"
+description = "Random heart bot for telegram by Maresiy"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "pyTelegramBotAPI",
+    "python-dotenv",
+    "requests[socks]",
+]
